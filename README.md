@@ -27,7 +27,6 @@ Article headline
 <img alt="ScotRail train at Queen Street station in Glasgow" src="https://media.istockphoto.com/id/509757835/photo/scotrail.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=QUFXuvkcvakvMsSDXbPLZti-0XOD_7UafxvIbrI3bfw=" style="width:100%; height:auto; display:block;"/>
 <p style="font-size:13px; color:#555555; margin-top:6px;">A ScotRail train at the platform at Queen Street station in Glasgow. Credits: Fotomen</p>
 </div>
-Article text and interactive graphics
 <p>A morning return ticket between Edinburgh and Glasgow has been almost halved in price since <a href="https://www.gov.scot/news/cheaper-and-simpler-rail-travel/" style="color:#923e2c;">peak rail fares were abolished</a> last September. For commuters, it meant a potential saving of nearly £16 every working day.</p>
 <p>But cheaper travel does not necessarily mean an easier journey.</p>
 <p>Scotland’s railway has recorded its worst punctuality in more than three years, with more than one in five recorded station stops reached at least three minutes late during November’s reporting period.</p>
