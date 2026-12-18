@@ -7,7 +7,7 @@
         <p style="font-size:34px; font-weight:bold; margin:0;">Scotland in Numbers</p>
        <p style="font-size:15px;">Data journalism | Scotland</p>
 <nav>
-    <a href="https://chloestudent2004.github.io/2023237521P3471/" style="color:white;">Rail travel</a>
+    <a href="https://chloestudent2004.github.io/2023237521P3471/"style="color:white;">Rail travel</a>
     |
     <a href="https://chloestudent2004.github.io/rental/index.html" style="color:white;">Rent control</a>
 </nav>
