@@ -1,7 +1,6 @@
 <html>
 </head>
 <body style="margin:0; background-color:white; color:#292929; font-family:Georgia, serif; font-size:18px; line-height:1.6;">
-
 <!-- Website banner -->
 <div style="background-color:#a34d39; color:white; padding:22px;">
     <div style="max-width:850px; margin:auto;">
@@ -9,8 +8,6 @@
         <p style="font-size:15px; margin:4px 0;">Data journalism | Scotland | Rail travel</p>
     </div>
 </div>
-
-
 <div style="max-width:850px; margin:30px auto; padding:0 20px;">
 <p style="color:#a34d39; font-size:14px; font-weight:bold;">Transport</p>
 <h1 style="font-size:40px; line-height:1.15; margin:12px 0;">Cheaper tickets, crowded carriages: can Scotland persuade more people to travel by train?</h1>
@@ -27,7 +24,6 @@
 <p>The findings come as the Scottish Government is spending an estimated £30m a year keeping peak fares off ScotRail services, while investing hundreds of millions of pounds in modernising the railway.</p>
 <p>The policy survived an earlier government trial which found that cheaper tickets primarily benefited existing passengers, particularly those on higher incomes in the central belt.</p>
 <p>ScotRail estimates that removing peak fares has increased passenger journeys by around 4%. How many of those journeys would otherwise have been made by car remains less certain.</p>
-Figure 1: Rail travel facts
 <div style="margin:24px 0;">
 <div class="flourish-embed flourish-cards" data-src="visualisation/31268921">
 <script src="https://public.flourish.studio/resources/embed.js"></script>
