@@ -1,9 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Scotland in Numbers - Rail travel</title>
+<html>
 </head>
 <body style="margin:0; background-color:white; color:#292929; font-family:Georgia, serif; font-size:18px; line-height:1.6;">
 
