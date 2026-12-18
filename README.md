@@ -35,13 +35,11 @@
 <p>For those considering swapping the car for the train, there is encouraging news.</p>
 <p>Figures published by the <a href="https://dataportal.orr.gov.uk/statistics/performance/passenger-rail-performance/" style="color:#923e2c;">Office of Rail and Road (ORR)</a> showed that cancellation rates fell to 1.8% between July and September, compared with 4.6% across the UK.</p>
 <p>Over the two years to September 2026, ScotRail’s cancellation score has fluctuated considerably, reaching 3.2% in December 2025 before falling to 1.4% in September this year.</p>
-Figure 2: ScotRail cancellations vary throughout the year
 <div style="margin:24px 0;">
 <iframe data-external="1" frameborder="0" height="495" scrolling="no" src="https://datawrapper.dwcdn.net/NCuLa/2/" style="width:100%; border:0;" title="ScotRail cancellations vary throughout the year" width="100%"></iframe>
 <p style="font-size:13px; color:#555555; margin-top:6px;"><a href="https://datawrapper.dwcdn.net/NCuLa/2/" rel="noopener" style="color:#923e2c;" target="_blank">Open interactive graphic</a></p>
 </div>
 <p>This improvement has not meant passengers are necessarily arriving on time. During November last year, the cancellation score fell from 3% to 1.9%, yet the proportion of recorded station stops reached within three minutes of scheduled time fell from 87% to 84.2%.</p>
-Figure 3: Punctuality remains inconsistent despite fewer cancellations
 <div style="margin:24px 0;">
 <iframe data-external="1" frameborder="0" height="525" scrolling="no" src="https://datawrapper.dwcdn.net/OMaOL/2/" style="width:100%; border:0;" title="Punctuality remains inconsistent despite fewer cancellations" width="100%"></iframe>
 <p style="font-size:13px; color:#555555; margin-top:6px;"><a href="https://datawrapper.dwcdn.net/OMaOL/2/" rel="noopener" style="color:#923e2c;" target="_blank">Open interactive graphic</a></p>
@@ -53,8 +51,7 @@ Figure 3: Punctuality remains inconsistent despite fewer cancellations
 <h2 style="color:#a34d39; font-size:26px; line-height:1.25; border-top:1px solid #dddddd; padding-top:18px; margin-top:36px;">The hidden cost of travelling by train</h2>
 <p>The price of a ticket is only one part of what passengers pay for their journey. Scottish passengers are having to set aside time to ensure they arrive as expected.</p>
 <p>Between July and September, almost nine in ten recorded ScotRail station stops were reached within three minutes of schedule.</p>
-<p>And yet, a closer look reveals that fewer than seven in ten trains arrived less than a minute late.</p>
-Figure 4: How late is late on Scotland’s railway?
+<p>And yet, a closer look reveals that fewer than seven in ten trains arrived less than a minute late.
 <div style="margin:24px 0;">
 <iframe data-external="1" frameborder="0" height="414" scrolling="no" src="https://datawrapper.dwcdn.net/xJuFh/2/" style="width:100%; border:0;" title="How late is late on Scotland’s railway?" width="100%"></iframe>
 <p style="font-size:13px; color:#555555; margin-top:6px;"><a href="https://datawrapper.dwcdn.net/xJuFh/2/" rel="noopener" style="color:#923e2c;" target="_blank">Open interactive graphic</a></p>
@@ -86,7 +83,6 @@ Figure 4: How late is late on Scotland’s railway?
 <p>In September, SNP MSP Lloyd Melville <a href="https://www.parliament.scot/chamber-and-committees/official-report/search-what-was-said-in-parliament/TPT-30-09-2026?iob=226270&amp;meeting=20272" style="color:#923e2c;">questioned Transport Scotland</a> over when passengers could expect the improvements.</p>
 <p>“It is quite a move from saying 2026 to now having no definite timescale,” he said.</p>
 <p>Transport Scotland chief executive Alison Irvine confirmed that a decision had yet to be taken, with a revised business case expected to inform ministers' next steps.</p>
-Figure 5: How reliable is your local railway station?
 <div style="margin:24px 0;">
 <iframe allowfullscreen="" frameborder="0" height="650" src="https://uploads.knightlab.com/storymapjs/cfff98aadffdaa953f2b495bcd0f584b/how-reliable-is-your-local-railway-station/index.html" style="width:100%; border:0;" title="How reliable is your local railway station?" width="100%"></iframe>
 <p style="font-size:13px; color:#555555; margin-top:6px;"><a href="https://uploads.knightlab.com/storymapjs/cfff98aadffdaa953f2b495bcd0f584b/how-reliable-is-your-local-railway-station/index.html" rel="noopener" style="color:#923e2c;" target="_blank">Open interactive graphic</a></p>
@@ -102,7 +98,6 @@ Figure 5: How reliable is your local railway station?
 <p>Among those affected by delays, however, only 58% were satisfied with how disruption was handled.</p>
 <p>Between April and July 2026, ScotRail closed 23,617 delay compensation claims, up 43% from the same period last year.</p>
 <p>Fewer than half were approved.</p>
-Figure 6: ScotRail delay compensation claims
 <div style="margin:24px 0;">
 <div class="flourish-embed flourish-pictogram" data-src="visualisation/31271798">
 <script src="https://public.flourish.studio/resources/embed.js"></script>
