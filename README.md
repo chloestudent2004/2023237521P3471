@@ -12,7 +12,6 @@
 
 <!-- Article -->
 <div style="max-width:850px; margin:30px auto; padding:0 20px;">
-Article headline
 <p style="color:#a34d39; font-size:14px; font-weight:bold;">Transport</p>
 <h1 style="font-size:40px; line-height:1.15; margin:12px 0;">Cheaper tickets, crowded carriages: can Scotland persuade more people to travel by train?</h1>
 <p style="font-size:22px; color:#505050; line-height:1.4;">With £30m a year spent abolishing peak fares, worsening punctuality and overcrowded services challenge Scotland’s ambitions to get motorists out of their cars.</p>
